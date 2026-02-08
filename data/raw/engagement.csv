@@ -1,0 +1,10 @@
+engagement_id,donor_id,activity_type,activity_date
+E001,D001,website_visit,2024-01-05
+E002,D001,form_submission,2024-01-08
+E003,D002,website_visit,2024-01-12
+E004,D003,event_participation,2024-02-18
+E005,D005,website_visit,2024-03-10
+E006,D006,form_submission,2024-04-10
+E007,D001,event_participation,2024-03-20
+E008,D008,website_visit,2024-04-05
+
